@@ -1,0 +1,10 @@
+.hero{
+    background-image: url(hero.jpg);
+    background-size: cover;
+    background-position: bottom;
+    padding: 100px 50px !important;
+    
+}
+.text{
+    text-align: justify;
+}
